@@ -1,0 +1,332 @@
+/* =========================================
+   MANAJEMEN CHATBOT – SPECIFIC STYLES
+   ========================================= */
+
+/* =========================================
+   Chatbot Avatar / Icon
+   ========================================= */
+.chatbot-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #7c3aed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin: 0 auto;
+}
+
+.chatbot-avatar-large {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #7c3aed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin: 0 auto;
+}
+
+/* =========================================
+   Detail Chatbot / Knowledge Modal
+   ========================================= */
+.chatbot-detail {
+    padding: 1.5rem;
+    background: #f8fafc;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+}
+
+.chatbot-detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.chatbot-detail-item:last-child {
+    border-bottom: none;
+}
+
+.chatbot-detail-label {
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.chatbot-detail-value {
+    color: var(--text-light);
+    text-align: right;
+}
+
+/* Status Coloring */
+.chatbot-detail-value.text-success {
+    color: var(--success-color) !important;
+}
+
+.chatbot-detail-value.text-warning {
+    color: var(--warning-color) !important;
+}
+
+.chatbot-detail-value.text-danger {
+    color: var(--danger-color) !important;
+}
+
+.chatbot-detail-value.text-info {
+    color: var(--info-color) !important;
+}
+
+/* =========================================
+   Chatbot Status Indicator
+   ========================================= */
+.chatbot-status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.chatbot-active {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: var(--success-color);
+}
+
+.chatbot-training {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: var(--warning-color);
+}
+
+.chatbot-inactive {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: var(--danger-color);
+}
+
+/* =========================================
+   Table Action Buttons
+   ========================================= */
+.table .btn-sm {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.table .btn-sm i {
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   Badge Styles
+   ========================================= */
+.badge.bg-success,
+.badge.bg-warning,
+.badge.bg-danger,
+.badge.bg-purple,
+.badge.bg-info {
+    padding: 0.4rem 0.8rem;
+    font-weight: 500;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.badge.bg-success { background-color: var(--success-color) !important; }
+.badge.bg-warning { background-color: var(--warning-color) !important; }
+.badge.bg-danger  { background-color: var(--danger-color) !important; }
+.badge.bg-purple  { background-color: var(--primary-color) !important; }
+.badge.bg-info    { background-color: var(--info-color) !important; }
+
+/* =========================================
+   Modal Global
+   ========================================= */
+.modal-content {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    background: linear-gradient(90deg, #f8fafc, #ffffff);
+    border-bottom: 1px solid #e2e8f0;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    padding: 1.5rem;
+}
+
+.modal-footer {
+    border-top: 1px solid #e2e8f0;
+    padding: 1.5rem;
+}
+
+.modal-title {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+/* =========================================
+   Modal Header (Detail)
+   ========================================= */
+.chatbot-modal-header {
+    text-align: center;
+    padding: 2rem 1.5rem 1rem;
+}
+
+/* =========================================
+   Card Footer
+   ========================================= */
+.card-footer {
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    padding: 1rem 1.5rem;
+}
+
+/* =========================================
+   Search Input
+   ========================================= */
+.search-input-container {
+    position: relative;
+    width: 400px;
+}
+
+.search-input-container i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+}
+
+.search-input-container input {
+    padding-left: 40px;
+}
+
+.input-group .form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+/* =========================================
+   Stats Icon
+   ========================================= */
+.icon-container {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-purple-light {
+    background-color: rgba(99, 102, 241, 0.1);
+}
+
+.bg-success-light {
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.bg-warning-light {
+    background-color: rgba(245, 158, 11, 0.1);
+}
+
+.bg-danger-light {
+    background-color: rgba(239, 68, 68, 0.1);
+}
+
+/* =========================================
+   Toast Notification
+   ========================================= */
+.toast-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 1rem 1.5rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    min-width: 300px;
+    transform: translateX(120%);
+    transition: transform 0.3s ease;
+    z-index: 9999;
+    border-left: 4px solid var(--primary-color);
+}
+
+.toast-notification.show {
+    transform: translateX(0);
+}
+
+.toast-success { border-left-color: var(--success-color); }
+.toast-warning { border-left-color: var(--warning-color); }
+.toast-info    { border-left-color: var(--info-color); }
+
+/* =========================================
+   Delete Confirmation Modal
+   ========================================= */
+#deleteChatbotModal .modal-content {
+    border-top: 4px solid var(--danger-color);
+}
+
+#deleteChatbotModal .modal-body {
+    padding: 2rem 1.5rem;
+}
+
+/* =========================================
+   Hover & Loading
+   ========================================= */
+.table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background: rgba(99, 102, 241, 0.05);
+}
+
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0); }
+    to   { transform: rotate(360deg); }
+}
+
+/* =========================================
+   Pagination
+   ========================================= */
+.pagination-container {
+    padding: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+    background: #f8fafc;
+}
+
+.page-item.active .page-link {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.page-link {
+    color: var(--primary-color);
+    border-radius: 8px;
+}
+
+/* =========================================
+   Responsive
+   ========================================= */
+@media (max-width: 768px) {
+    .chatbot-avatar { width: 35px; height: 35px; font-size: 0.8rem; }
+    .chatbot-avatar-large { width: 80px; height: 80px; font-size: 1.5rem; }
+    .table-responsive { font-size: 0.9rem; }
+}
+
+@media (max-width: 576px) {
+    .search-input-container { width: 100%; }
+    .modal-dialog { margin: 0.75rem; }
+}
